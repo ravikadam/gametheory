@@ -14,6 +14,13 @@ else without importing them, and it never owns the event loop — you drive it.
 ## Install
 
 ```bash
+pip install agent-gametheory
+```
+
+The distribution is named `agent-gametheory` on PyPI, but the import is
+simply `import gametheory`. For development:
+
+```bash
 git clone https://github.com/ravikadam/gametheory.git
 cd gametheory
 pip install -e ".[dev]"     # library + pytest

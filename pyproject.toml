@@ -1,15 +1,37 @@
 [build-system]
-requires = ["setuptools>=61"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "gametheory"
+name = "agent-gametheory"
 version = "0.1.0"
 description = "A light game-theory layer for multi-agent systems: agents publish action events, the library reduces them into outcomes."
 readme = "README.md"
-license = { file = "LICENSE" }
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Ravindra Kadam", email = "ravindrakad@gmail.com" }]
 requires-python = ">=3.10"
 dependencies = []
+keywords = ["game-theory", "multi-agent", "mechanism-design", "auctions", "negotiation", "llm-agents"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://github.com/ravikadam/gametheory"
+Repository = "https://github.com/ravikadam/gametheory"
+Issues = "https://github.com/ravikadam/gametheory/issues"
 
 [project.optional-dependencies]
 langgraph = ["langgraph"]
@@ -17,3 +39,6 @@ dev = ["pytest"]
 
 [tool.setuptools.packages.find]
 include = ["gametheory*"]
+
+[tool.setuptools.package-data]
+gametheory = ["py.typed"]
